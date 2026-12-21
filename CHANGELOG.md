@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.5
+
+- Expand npm search keywords and Student MCP Suite cross-links.
+
 ## 0.1.4
 
 - Update dependencies, including the MCP SDK (1.32.3), TypeScript 7.1 and Vitest 5.1.
